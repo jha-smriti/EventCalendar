@@ -66,7 +66,7 @@ The project is deployed on **Vercel**. Access the live application here:
 
 [https://event-calendar-eeyr.vercel.app/](https://event-calendar-eeyr.vercel.app/)
 
-GitHub repository: [https://github.com/janhavi-naik14/EventCalendar.git](https://github.com/janhavi-naik14/EventCalendar.git) *(Replace this with your GitHub repository link)*
+GitHub repository: [https://github.com/ur username/EventCalendar.git](https://github.com/janhavi-naik14/EventCalendar.git) *(Replace this with your GitHub repository link)*
 
 ---
 
@@ -92,7 +92,7 @@ GitHub repository: [https://github.com/janhavi-naik14/EventCalendar.git](https:/
 
 ## **Credits**
 
-Built by [Janhavi Naik](#). For more information, feel free to reach out or visit the [React documentation](https://reactjs.org/) and [shadcn documentation](https://ui.shadcn.com/docs/).
+Built by [SMRITI JHA](#). For more information, feel free to reach out or visit the [React documentation](https://reactjs.org/) and [shadcn documentation](https://ui.shadcn.com/docs/).
 
 ---
 
